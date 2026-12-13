@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | CampusVibe</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="logo" href="../home/index.html">Campus<span>Vibe</span></a>
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../home/index.html">Home</a></li>
+            <li><a href="../events/index.html">Events</a></li>
+            <li><a href="../schedule/index.html">Schedule</a></li>
+            <li><a href="../gallery/index.html">Gallery</a></li>
+            <li><a href="../registration/index.html">Register</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+</header><main class="registration-section">
+<div class="container registration-layout">
+<div><p class="eyebrow">BE PART OF IT</p><h1>Register for an event</h1><p>Fill in your details below. We can't wait to see you there!</p></div>
+<form id="registrationForm" class="registration-form">
+<label for="studentName">Full name</label><input type="text" id="studentName" name="studentName" placeholder="Enter your name" required>
+<label for="studentEmail">Email address</label><input type="email" id="studentEmail" name="studentEmail" placeholder="you@example.com" required>
+<label for="eventSelect">Choose an event</label>
+<select id="eventSelect" name="event" required><option value="">Select an event</option><option>Battle of Bands</option><option>Code Sprint</option><option>Art &amp; Craft</option></select>
+<button class="button form-button" type="submit">Submit Registration</button><p id="formMessage" class="form-message" aria-live="polite"></p>
+</form>
+</div>
+</main><footer class="site-footer">
+    <div class="container footer-content">
+        <a class="logo footer-logo" href="../home/index.html">Campus<span>Vibe</span></a>
+        <p>College Event Portal · © <span id="year"></span></p>
+    </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
